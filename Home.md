@@ -5,7 +5,7 @@ Wednesday Feb 7th 2024
 Attendance:
 - [x] Colton
 - [x] Yesith
-- [x] Hunaid
+- [x] Harnoor
 - [ ]
 - [ ]
 - [ ]
