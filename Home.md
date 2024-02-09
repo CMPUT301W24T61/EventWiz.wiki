@@ -6,7 +6,7 @@ Attendance:
 - [x] Colton
 - [x] Yesith
 - [x] Harnoor
-- [ ]
+- [x] Hunaid
 - [ ]
 - [ ]
 - [ ]
