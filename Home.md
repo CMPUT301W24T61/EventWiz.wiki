@@ -6,7 +6,7 @@
 
 |Name                  | CCID          |Github Username|
 |:--------------------:|:-------------:|:-------------: 
-| Yesith Singarachchige| singarac      |yesiths24.  |
+| Yesith Singarachchige| singarac      |yesiths24  |
 | Member #2            | connick       |TheLuckyTaco|
 | Member #3            | khan19        |hunaidkhan  |
 | Member #4            | lmlee1        |RuralEdu    |
