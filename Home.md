@@ -1,4 +1,4 @@
-## Welcome to the CMPUT301 Group Project/EventWiz wiki!
+## Welcome to the CMPUT301 Group Project / EventWiz wiki!
 
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
 
