@@ -23,7 +23,7 @@
 # Project Milestones
 
 Part 1:
-* [Team](doc/team.txt)
+* [Team](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/blob/main/doc/team.txt)
 
 
 
