@@ -24,10 +24,10 @@
 * [Team](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/blob/main/doc/team.txt)
 
 ## Part 2:
-* [Product Backlog]
-* [UI Mockups]
-* [Storyboard]
-* [CRC Cards]
+* [Product Backlog](https://github.com/orgs/CMPUT301W24T61/projects/3)
+* [UI Mockups](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Part-2:-UI-Mock%E2%80%90ups)
+* [Storyboard](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Part-2:-Storyboard-Sequences)
+* [CRC Cards](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Part-2:-CRC-Cards)
 
 
 
