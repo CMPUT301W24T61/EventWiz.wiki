@@ -6,8 +6,6 @@ Welcome to the CMPUT301ClassProject wiki!
 
 # Members
 
-Colons can be used to align columns.
-
 |Name                  | CCID          | 
 |:--------------------:|:-------------:| 
 | Yesith Singarachchige| singarac      |
@@ -22,6 +20,6 @@ Colons can be used to align columns.
 * 07-Feb-2024
 
 ***
-Wednesday Feb 7th 2024
+
 
 
