@@ -17,7 +17,7 @@ Welcome to the CMPUT301ClassProject wiki!
 | Member #7            |               |  
 
 # Meeting Minutes
-* [07-Feb-2024](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/_new)
+* [07-Feb-2024](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Meeting-2024%E2%80%9002%E2%80%9007)
 
 ***
 
