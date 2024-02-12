@@ -23,7 +23,7 @@
 # Project Milestones
 
 Part 1:
-* doc/team.txt
+* [Team](doc/team.txt)
 
 
 
