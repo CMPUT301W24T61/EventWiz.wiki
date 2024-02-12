@@ -6,13 +6,13 @@
 
 |Name                  | CCID          |Github Username|
 |:--------------------:|:-------------:|:-------------: 
-| Yesith Singarachchige| singarac      |yesiths24|
-| Member #2            |               |        |
-| Member #3            |               |        |
-| Member #4            |               |        |
-| Member #5            |               |        |
-| Member #6            |               |        |
-| Member #7            |               |        |  
+| Yesith Singarachchige| singarac      |yesiths24.  |
+| Member #2            | connick       |TheLuckyTaco|
+| Member #3            | khan19        |hunaidkhan  |
+| Member #4            | lmlee1        |RuralEdu    |
+| Member #5            | junkai8       |qeqfrq      |       
+| Member #6            | csahoo        |Chinmoy03   |
+| Member #7            | hsdeol        |deol1099    |  
 
 # Meeting Minutes
 * [07-Feb-2024](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Meeting-2024%E2%80%9002%E2%80%9007)
