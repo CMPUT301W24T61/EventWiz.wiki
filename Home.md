@@ -4,15 +4,15 @@
 
 # Members
 
-|Name                  | CCID          | 
-|:--------------------:|:-------------:| 
-| Yesith Singarachchige| singarac      |
-| Member #2            |               |
-| Member #3            |               |
-| Member #4            |               |
-| Member #5            |               |
-| Member #6            |               |
-| Member #7            |               |  
+|Name                  | CCID          |Github Username|
+|:--------------------:|:-------------:|:-------------: 
+| Yesith Singarachchige| singarac      |yesiths24|
+| Member #2            |               |        |
+| Member #3            |               |        |
+| Member #4            |               |        |
+| Member #5            |               |        |
+| Member #6            |               |        |
+| Member #7            |               |        |  
 
 # Meeting Minutes
 * [07-Feb-2024](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Meeting-2024%E2%80%9002%E2%80%9007)
