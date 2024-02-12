@@ -22,8 +22,14 @@
 ***
 # Project Milestones
 
-Part 1:
+## Part 1:
 * [Team](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/blob/main/doc/team.txt)
+
+## Part 2:
+* [Product Backlog]
+* [UI Mockups]
+* [Storyboard]
+* [CRC Cards]
 
 
 
