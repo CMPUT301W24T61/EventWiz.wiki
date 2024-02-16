@@ -10,10 +10,10 @@
 | Yesith Singarachchige| singarac      |yesiths24  |
 | Colton Connick            | connick       |TheLuckyTaco|
 | Hunaid Khan            | khan19        |hunaidkhan  |
-| Member #4            | lmlee1        |RuralEdu    |
-| Jack Fu            | junkai8       |qeqfrq      |       
-| Chinmoy Sahoo          | csahoo        |Chinmoy03   |
-| Member #7            | hsdeol        |deol1099    |  
+| Chinmoy Sahoo            |csahoo         |Chinmoy03    |
+| Jack Fu           | junkai8       |qeqfrq      |       
+| Member #6          | lmlee1        |RuralEdu   |
+| Member #7           | hsdeol        |deol1099    |  
 
 # Meeting Minutes
 * [07-Feb-2024](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Meeting-2024%E2%80%9002%E2%80%9007)
