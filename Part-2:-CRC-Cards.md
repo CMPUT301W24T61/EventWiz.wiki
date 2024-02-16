@@ -9,18 +9,13 @@
 | Reuse existing QR codes | Attendee |
 | View list of attendees | GeolocationService |
 | Send notifications to attendees|NotificationService|
-| Upload event posters|EventPosterUploader|
+| Upload event posters|ImageService|
 | Track real-time attendance|AttendanceTracker|
-| Share QR code images to other apps|MapService|
+| Share QR code images to other apps|
 | Generate promotion QR codes|SignUpLimitChecker (optional)|
-| View map of check-ins|
+| View map of check-ins|MapService|
 | View attendee sign-ups|
 | Limit the number of attendees (optional)|
-
-
-
-
----
 
 ---
 
@@ -31,12 +26,12 @@
 | Scan QR codes to check into events | QRCodeScanner |
 | Update profile information | ProfileService |
 | Receive push notifications | NotificationService |
-| View event details and announcements|EventBrowser|
+| View event details and announcements|EventDashBoard|
 | Generate profile picture from profile name||
-| Upload profile pictures|EventDetailsViewer|
-| Remove profile pictures
+| Upload profile pictures|ImageService|
+| Remove profile pictures|
 | Sign up for events|SignUpManager|
-| Browse event posters/details|EventBrowser|
+| Browse Events|EventRepository|
 | View signed-up events
 
 ---
@@ -108,7 +103,7 @@
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Manage attendee profiles | Attendee |
-| Store and retrieve profile information | Database |
+| Store and retrieve profile information | FireBaseService |
 
 ---
 
@@ -125,7 +120,7 @@
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Manage application-level settings and data | Database |
+| Manage application-level settings and data | FireBaseService |
 | Oversee user activity and content moderation | Organizer, Attendee |
 
 ---
