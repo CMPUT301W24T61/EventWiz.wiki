@@ -1,4 +1,4 @@
-# Welcome to the CMPUT301 Group Project / EventWiz wiki!
+# Welcome to the CMPUT301 Group Project-EventWiz wiki!
 
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=7590575)
 
@@ -8,11 +8,11 @@
 |Name                  | CCID          |Github Username|
 |:--------------------:|:-------------:|:-------------: 
 | Yesith Singarachchige| singarac      |yesiths24  |
-| Member #2            | connick       |TheLuckyTaco|
-| Member #3            | khan19        |hunaidkhan  |
-| Member #4            | lmlee1        |RuralEdu    |
+| Colton Connick            | connick       |TheLuckyTaco|
+| Hunaid Khan            | khan19        |hunaidkhan  |
+| Member #5            | lmlee1        |RuralEdu    |
 | Member #5            | junkai8       |qeqfrq      |       
-| Member #6            | csahoo        |Chinmoy03   |
+| Chinmoy Sahoo          | csahoo        |Chinmoy03   |
 | Member #7            | hsdeol        |deol1099    |  
 
 # Meeting Minutes
