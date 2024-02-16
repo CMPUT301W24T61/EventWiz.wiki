@@ -1,65 +1,147 @@
 ## QR Code Event Check-In System Classes
 
-### Class: `Event`
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| id | String | Unique identifier for the event |
-| title | String | Name of the event |
-| date | DateTime | When the event is scheduled |
-| location | String | Physical location of the event |
-| qrCode | String | QR code data for the event |
-| attendeeLimit | Integer | Maximum number of attendees (optional) |
-| attendees | List<Attendee> | List of attendees who checked in |
+## Class: Event
 
 | Responsibilities | Collaborators |
-|------------------|---------------|
-| Manage event details | Organizer, FirebaseService |
-| Generate QR codes | QRCodeService |
-| Track attendance | Attendee |
-| Validate check-ins | GeolocationService, QRCodeScanner |
+| ---------------- | ------------- |
+| Store and manage event details such as name, date, and location | Organizer, Database |
+| Generate unique QR codes for event check-in | QRCodeGenerator |
+| Track and update attendance in real-time | Attendee |
+| Optionally validate attendee location during check-in | GeolocationService |
 
-| Methods | Return Type | Description |
-|---------|-------------|-------------|
-| createEvent() | void | Sets up a new event with details |
-| generateQRCode() | void | Creates a unique QR code for the event |
-| checkInAttendee() | void | Registers an attendee's check-in |
-| sendUpdate() | void | Sends a notification with event updates |
+---
 
-### Class: `Organizer`
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| id | String | Unique identifier for the organizer |
-| name | String | Name of the organizer |
-| events | List<Event> | Events organized by this person |
+## Class: Organizer
 
 | Responsibilities | Collaborators |
-|------------------|---------------|
-| Create and update events | Event |
-| Upload event images | ImageService |
-| Send notifications | NotificationService |
+| ---------------- | ------------- |
+| Create events and manage their details | Event |
+| Upload and manage event images/posters | ImageService |
+| Communicate with attendees via push notifications | NotificationService |
+| View and analyze attendance data | Dashboard |
 
-| Methods | Return Type | Description |
-|---------|-------------|-------------|
-| createEvent() | Event | Creates a new event |
-| updateEvent() | void | Updates details for an existing event |
-| sendNotification() | void | Sends out a notification to attendees |
+---
 
-### Class: `Attendee`
-| Attribute | Type | Description |
-|-----------|------|-------------|
-| id | String | Unique identifier for the attendee |
-| name | String | Name of the attendee |
-| profileImage | Image | Profile picture of the attendee |
-| checkedInEvents | List<Event> | Events the attendee has checked into |
+## Class: Attendee
 
 | Responsibilities | Collaborators |
-|------------------|---------------|
-| Check into events | Event, QRCodeScanner |
-| Manage personal profile | ProfileService |
-| Receive event updates | NotificationService |
+| ---------------- | ------------- |
+| Scan QR codes to check into events | QRCodeScanner |
+| Manage personal profile information | ProfileService |
+| Receive and view event notifications and details | NotificationService |
 
-| Methods | Return Type | Description |
-|---------|-------------|-------------|
-| checkIn() | void | Checks the attendee into an event |
-| updateProfile() | void | Updates the attendee's profile information |
-| receiveNotification() | void | Receives a notification from the organizer |
+---
+
+## Class: QRCodeGenerator
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Generate QR codes for events | Event |
+| Provide QR codes for sharing with external services | Organizer |
+
+---
+
+## Class: QRCodeScanner
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Scan QR codes using the device's camera | Attendee |
+| Validate QR code data against event details | Event |
+
+---
+
+## Class: FirebaseService
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Handle data storage and retrieval in Firebase | Event, Organizer, Attendee |
+| Manage real-time data synchronization | Event |
+
+---
+
+## Class: NotificationService
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Send targeted notifications to attendees | Organizer |
+| Handle notification subscriptions and opt-outs | Attendee |
+
+---
+
+## Class: ImageService
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Upload and store images for events and profiles | Organizer, Attendee |
+| Serve images to the app for display | Event |
+
+---
+
+## Class: ProfileService
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Manage attendee profiles | Attendee |
+| Store and retrieve profile information | Database |
+
+---
+
+## Class: GeolocationService
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Verify attendee location during event check-in | Attendee |
+| Provide location data to the Organizer for analytics | Organizer |
+
+---
+
+## Class: Administrator
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Manage application-level settings and data | Database |
+| Oversee user activity and content moderation | Organizer, Attendee |
+
+---
+
+## Class: Dashboard
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Display real-time attendance data | Event |
+| Provide analytical insights to Organizers | Organizer |
+
+---
+
+## Class: EventRepository
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Abstract the data layer for event operations | FirebaseService |
+
+---
+
+## Class: UserRepository
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Abstract the data layer for user operations | FirebaseService |
+
+---
+
+## Class: ImageRepository
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Abstract the data layer for image operations | FirebaseService, ImageService |
+
+---
+
+## Class: NotificationRepository
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Abstract the data layer for notification operations | FirebaseService, NotificationService |
+
+---
+
