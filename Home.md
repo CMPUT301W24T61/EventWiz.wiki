@@ -10,8 +10,8 @@
 | Yesith Singarachchige| singarac      |yesiths24  |
 | Colton Connick            | connick       |TheLuckyTaco|
 | Hunaid Khan            | khan19        |hunaidkhan  |
-| Member #5            | lmlee1        |RuralEdu    |
-| Member #5            | junkai8       |qeqfrq      |       
+| Member #4            | lmlee1        |RuralEdu    |
+| Jack Fu            | junkai8       |qeqfrq      |       
 | Chinmoy Sahoo          | csahoo        |Chinmoy03   |
 | Member #7            | hsdeol        |deol1099    |  
 
