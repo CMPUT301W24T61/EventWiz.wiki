@@ -1,24 +1,26 @@
 ## QR Code Event Check-In System Classes
 
-## Class: Event
-
-| Responsibilities | Collaborators |
-| ---------------- | ------------- |
-| Store and manage event details such as name, date, and location | Organizer, Database |
-| Generate unique QR codes for event check-in | QRCodeGenerator |
-| Track and update attendance in real-time | Attendee |
-| Optionally validate attendee location during check-in | GeolocationService |
-
----
-
 ## Class: Organizer
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Create events and manage their details | Event |
-| Upload and manage event images/posters | ImageService |
-| Communicate with attendees via push notifications | NotificationService |
-| View and analyze attendance data | Dashboard |
+| Create events | Event |
+| Generate unique QR codes | QRCodeGenerator |
+| Reuse existing QR codes | Attendee |
+| View list of attendees | GeolocationService |
+| Send notifications to attendees|NotificationService|
+| Upload event posters|EventPosterUploader|
+| Track real-time attendance|AttendanceTracker|
+| Share QR code images to other apps|MapService|
+| Generate promotion QR codes|SignUpLimitChecker (optional)|
+| View map of check-ins|
+| View attendee sign-ups|
+| Limit the number of attendees (optional)|
+
+
+
+
+---
 
 ---
 
@@ -27,8 +29,29 @@
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Scan QR codes to check into events | QRCodeScanner |
-| Manage personal profile information | ProfileService |
-| Receive and view event notifications and details | NotificationService |
+| Update profile information | ProfileService |
+| Receive push notifications | NotificationService |
+| View event details and announcements|EventBrowser|
+| Generate profile picture from profile name||
+| Upload profile pictures|EventDetailsViewer|
+| Remove profile pictures
+| Sign up for events|SignUpManager|
+| Browse event posters/details|EventBrowser|
+| View signed-up events
+
+---
+
+## Class: Event
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+| Manage event details|Organizer|
+| Store attendee list|Attendee|
+| Store attendance|Administrator|
+| Send notifications to attendees|NotificationService|
+| Carry event posters|EventPosterUploader|
+| Store unique QR check-in/promotional codes|QRCodeGenerator|
+| Reuse QR codes
 
 ---
 
@@ -36,8 +59,9 @@
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Generate QR codes for events | Event |
+| Generate QR check-in & promotional codes for events | Event |
 | Provide QR codes for sharing with external services | Organizer |
+
 
 ---
 
@@ -63,8 +87,8 @@
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Send targeted notifications to attendees | Organizer |
-| Handle notification subscriptions and opt-outs | Attendee |
+| Send notifications to attendees | Organizer |
+| Receive push notifications to be sent | Attendee |
 
 ---
 
@@ -72,8 +96,10 @@
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
-| Upload and store images for events and profiles | Organizer, Attendee |
+| Upload and store images for event posters and profiles | Organizer, Attendee |
 | Serve images to the app for display | Event |
+| Enlarge Image Thumbnail on Click||
+
 
 ---
 
@@ -104,12 +130,13 @@
 
 ---
 
-## Class: Dashboard
+## Class: EventDashboard
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
 | Display real-time attendance data | Event |
-| Provide analytical insights to Organizers | Organizer |
+| Provide checked-in/signed up attendee Counts | Organizer |
+
 
 ---
 
@@ -144,4 +171,15 @@
 | Abstract the data layer for notification operations | FirebaseService, NotificationService |
 
 ---
+## Class: AttendanceTracker
+
+| Responsibilities | Collaborators |
+| ---------------- | ------------- |
+|Track real-time attendance|Organizer|
+|                          |Event|
+|                          |Attendee|
+
+
+
+
 
