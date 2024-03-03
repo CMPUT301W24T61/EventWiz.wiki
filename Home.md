@@ -35,8 +35,8 @@
 ## Part 3
 * [Product Backlog](https://github.com/orgs/CMPUT301W24T61/projects/3)
 * [UI Mockups](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-UI-Mock-Ups)
-* [Storyboard](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Part-2:-Storyboard-Sequences)
-* [CRC Cards](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Part-2:-CRC-Cards)
+* [Storyboard](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-Story-Board)
+* [CRC Cards](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-CRC-Cards)
 
 
 
