@@ -60,7 +60,7 @@
 
 ---
 
-## Class: QRCodeScanner
+## Class: QRCodeScannerActivity
 
 | Responsibilities | Collaborators |
 | ---------------- | ------------- |
@@ -173,6 +173,12 @@
 |Track real-time attendance|Organizer|
 |                          |Event|
 |                          |Attendee|
+
+## Class: BrowseEventsActivity
+
+| Responsiblities | Collaborators |
+| --------------- | ------------- |
+| Display information for events | Event |
 
 
 
