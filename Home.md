@@ -19,6 +19,7 @@
 * [07-Feb-2024](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Meeting-2024%E2%80%9002%E2%80%9007)
 * [14-Feb-2024](https://github.com/CMPUT301W24T61/CMPUT301ClassProject/wiki/Meeting-2024%E2%80%9002%E2%80%9014)
 * [28-Feb-2024](https://github.com/CMPUT301W24T61/EventWiz/wiki/Meeting-2024%E2%80%9002%E2%80%9028)
+* [06-Mar-2024](https://github.com/CMPUT301W24T61/EventWiz/wiki/Meeting-2024%E2%80%9003%E2%80%9007)
 
 ***
 # Project Milestones
