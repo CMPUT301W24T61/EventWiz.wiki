@@ -38,6 +38,6 @@
 * [UI Mockups](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-UI-Mock-Ups)
 * [Storyboard](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-Story-Board)
 * [CRC Cards](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-CRC-Cards)
-
+* [UML Diagram](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-UML-Diagram)
 
 
