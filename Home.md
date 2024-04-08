@@ -40,4 +40,9 @@
 * [CRC Cards](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-CRC-Cards)
 * [UML Diagram](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-3-UML-Diagram)
 
-
+## Part 4
+* [Product Backlog](https://github.com/orgs/CMPUT301W24T61/projects/3)
+* [UI Mockups](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-4-UI-Mockups)
+* [Storyboard](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-4-Story-Board)
+* [CRC Cards](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-4-CRC-Cards)
+* [UML Diagram](https://github.com/CMPUT301W24T61/EventWiz/wiki/Part-4-UML-Diagram)
